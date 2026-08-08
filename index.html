@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Coin Crypto</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(circle at top,#2b0033 0%,#120018 55%,#050008 100%);
+  color:white;
+  overflow:hidden;
+}
+
+.container{
+  width:min(92vw,760px);
+  padding:30px;
+  border-radius:26px;
+  background:rgba(20,8,30,.9);
+  border:2px solid rgba(255,153,0,.5);
+  box-shadow:
+    0 0 20px rgba(255,153,0,.35),
+    0 0 50px rgba(255,0,102,.2);
+}
+
+h1{
+  margin:0 0 8px;
+  text-align:center;
+  font-size:clamp(2.2rem,5vw,3.8rem);
+  color:#ffd54a;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  text-shadow:
+    0 0 6px #ff9800,
+    0 0 16px #ff5e00,
+    0 0 28px #ff00aa;
+}
+
+.subtitle{
+  text-align:center;
+  color:#ffd8f2;
+  margin-bottom:26px;
+}
+
+.step{
+  margin-bottom:22px;
+}
+
+label{
+  display:block;
+  margin-bottom:8px;
+  color:#ffe082;
+  font-weight:700;
+  text-transform:uppercase;
+}
+
+.input-box{
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.12);
+  background:rgba(255,255,255,.06);
+  color:#ffffff;
+  font-size:1rem;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  word-break:break-all;
+}
+
+.cursor{
+  display:inline-block;
+  width:2px;
+  height:22px;
+  background:#00e676;
+  margin-left:3px;
+  animation:blink .8s infinite;
+}
+
+@keyframes blink{
+  0%,50%{ opacity:1; }
+  51%,100%{ opacity:0; }
+}
+
+.status{
+  margin-top:10px;
+  padding:12px 14px;
+  border-radius:12px;
+  background:rgba(255,255,255,.06);
+  color:#d8d8d8;
+  font-size:.95rem;
+}
+
+.success{
+  margin-top:26px;
+  padding:22px;
+  border-radius:18px;
+  text-align:center;
+  background:rgba(0,255,140,.12);
+  border:1px solid rgba(0,255,140,.35);
+  color:#c8ffe6;
+  animation:pulse 1.6s ease-in-out infinite;
+}
+
+.success h2{
+  margin:0 0 12px;
+  color:#9cffd0;
+  font-size:2rem;
+}
+
+.success p{
+  margin:10px 0;
+  line-height:1.55;
+}
+
+.footer{
+  margin-top:18px;
+  text-align:center;
+  color:#c9b8d8;
+  font-size:.92rem;
+}
+
+@keyframes pulse{
+  0%,100%{ transform:scale(1); }
+  50%{ transform:scale(1.02); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Pizza Coin Crypto</h1>
+
+  <div class="subtitle">
+    Visual guidance demo – fields automatically fill letter by letter
+  </div>
+
+  <div class="step">
+    <label>1. Enter Your Email Address</label>
+    <div class="input-box">
+      <span id="emailField"></span><span class="cursor"></span>
+    </div>
+    <div class="status">
+      This is where you will receive your electronic pizza gift card and confirmation.
+    </div>
+  </div>
+
+  <div class="step">
+    <label>2. Enter Your Polygon Receive Address (0x...)</label>
+    <div class="input-box">
+      <span id="receiveField"></span><span class="cursor"></span>
+    </div>
+    <div class="status">
+      20 PZZC will be sent to this Polygon wallet address after payment confirmation.
+    </div>
+  </div>
+
+  <div class="step">
+    <label>3. Enter Payment Wallet Address (0x...)</label>
+    <div class="input-box">
+      <span id="paymentField"></span><span class="cursor"></span>
+    </div>
+    <div class="status">
+      This is the wallet that will send the $20.00 USDC payment.
+    </div>
+  </div>
+
+  <div class="success">
+    <h2>🎉 Demo Purchase Complete 🎉</h2>
+
+    <p><strong>PAYMENT AMOUNT:</strong> $20.00 USDC</p>
+
+    <p><strong>USDC : PZZC ON 1:1 BASIS</strong></p>
+
+    <p><strong>SUCCESS 20 PZZC RECIEVED TO YOUR POLYGON ADDRESS</strong></p>
+
+    <p>
+      SUCCESS ELECTRONIC <strong>$10 PIZZA PIZZA GIFT CARD 🍕💳</strong><br>
+      NUMBER <strong>#545-PZZW45</strong><br>
+      USABLE IMMEDIATELY RECIEVED TO EMAIL YOU PROVIDED
+    </p>
+
+    <p><strong>THANK YOU</strong><br>
+    RETURN AND PURCHASE AGAIN AS MUC AS YOU LIKE AS OFTEN AS YOU LIKE</p>
+  </div>
+
+  <div class="footer">
+    The typing animation repeats forever to visually show clients where to enter their information.
+  </div>
+
+</div>
+
+<script>
+const fields = [
+  {
+    element: document.getElementById('emailField'),
+    text: 'customer@example.com'
+  },
+  {
+    element: document.getElementById('receiveField'),
+    text: '0x8F3Cf7ad23Cd3CaDbD9735AFf958023239c6A063'
+  },
+  {
+    element: document.getElementById('paymentField'),
+    text: '0x742d35Cc6634C0532925a3b844Bc454e4438f44e'
+  }
+];
+
+function typeText(field, text, speed = 70) {
+  return new Promise(resolve => {
+    field.textContent = '';
+    let index = 0;
+
+    const timer = setInterval(() => {
+      field.textContent += text.charAt(index);
+      index++;
+
+      if (index >= text.length) {
+        clearInterval(timer);
+        setTimeout(resolve, 900);
+      }
+    }, speed);
+  });
+}
+
+async function runTypingCycle() {
+  while (true) {
+
+    for (const item of fields) {
+      await typeText(item.element, item.text, 55);
+    }
+
+    await new Promise(r => setTimeout(r, 3500));
+
+    fields.forEach(f => f.element.textContent = '');
+
+    await new Promise(r => setTimeout(r, 700));
+  }
+}
+
+runTypingCycle();
+</script>
+
+</body>
+</html>
